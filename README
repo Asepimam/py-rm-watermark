@@ -1,0 +1,39 @@
+# py-rm-watermark
+
+Small utility to remove watermarks from videos (Python). Intended as a local tool for experimenting with simple watermark removal techniques and workflow automation.
+
+## Features
+- Remove common visible watermarks from videos mp4
+- Minimal, dependency-light implementation for quick experimentation
+
+## Requirements
+- Python 3.8+
+- Recommended: create a virtual environment
+
+## Install
+```bash
+python -m venv venv
+source venv/bin/activate
+pip install -r requirement.txt
+```
+
+## Usage
+Run the main script
+
+```bash
+python main.py
+```
+
+
+
+## Development
+- Use the `venv` virtualenv to isolate dependencies
+- Add tests and small datasets under a `tests/` directory
+- Follow the `.gitignore` for recommended ignored files
+
+## Contributing
+Open an issue or a PR with a focused change. Keep changes small and document any algorithmic updates.
+
+## License
+Specify license here (e.g., MIT) or add a `LICENSE` file.
+
